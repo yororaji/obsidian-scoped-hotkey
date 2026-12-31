@@ -5,6 +5,6 @@
 	"minAppVersion": "1.13.0",
 	"description": "Inspect workspace context for scoped hotkey rules.",
 	"author": "Yoshiro M",
-	"authorUrl": "https://github.com/y-writings",
+	"authorUrl": "https://github.com/yororaji",
 	"isDesktopOnly": false
 }
